@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PhD Europe Coaching — coaching and consulting to help students and professionals land a funded PhD position in Europe.">
+  <title>PhD Europe Coaching — Get Your PhD in Europe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="top">
+    <a class="nav__logo" href="#top">
+      <span class="nav__logo-mark">PhD<span class="nav__logo-accent">*</span>EU</span>
+    </a>
+
+    <nav class="nav__links" id="navLinks">
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#packages" data-i18n="nav.packages">Packages</a>
+      <a href="#process" data-i18n="nav.process">Process</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#gallery" data-i18n="nav.gallery">Gallery</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+      <a href="#contact" class="nav__cta" data-i18n="nav.cta">Book a call</a>
+    </nav>
+
+    <div class="nav__tools">
+      <button class="lang-toggle" id="langToggle" aria-label="Switch language / Cambiar idioma">
+        <span class="lang-toggle__opt" data-lang-opt="es">🇪🇸 ES</span>
+        <span class="lang-toggle__opt" data-lang-opt="en">🇬🇧 EN</span>
+      </button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode / Cambiar modo oscuro">☾</button>
+      <button class="nav__burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <div class="hero__sticker sticker sticker--pink" data-i18n="hero.sticker">100+ admits since 2019</div>
+      <div class="hero__sticker sticker sticker--yellow hero__sticker--2" data-i18n="hero.sticker2">Funded positions only</div>
+
+      <h1 class="hero__title">
+        <span class="hero__line" data-i18n="hero.title1">GET YOUR</span>
+        <span class="hero__line hero__line--accent" data-i18n="hero.title2">PHD IN EUROPE</span>
+      </h1>
+
+      <p class="hero__sub" data-i18n="hero.sub">
+        1-on-1 coaching & consulting to help you land a fully-funded PhD position
+        in Europe. Applications, strategy, and a step-by-step roadmap — in English or Spanish.
+      </p>
+
+      <div class="hero__actions">
+        <a href="#contact" class="btn btn--primary" data-i18n="hero.cta1">Start your roadmap</a>
+        <a href="#packages" class="btn btn--ghost" data-i18n="hero.cta2">See packages</a>
+      </div>
+
+      <div class="hero__marquee" aria-hidden="true">
+        <div class="hero__marquee-track">
+          <span>CV / EUROPASS ✦ COVER LETTER ✦ INTERVIEW PREP ✦ FUNDING ✦ PROPOSAL ✦ SCHOLARSHIPS ✦</span>
+          <span>CV / EUROPASS ✦ COVER LETTER ✦ INTERVIEW PREP ✦ FUNDING ✦ PROPOSAL ✦ SCHOLARSHIPS ✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES ===== -->
+    <section class="section services" id="services">
+      <div class="section__head">
+        <span class="tag" data-i18n="services.tag">What I offer</span>
+        <h2 class="section__title" data-i18n="services.title">SERVICES THAT GET<br>YOU <span class="hl">ACCEPTED</span></h2>
+      </div>
+
+      <div class="cards">
+        <article class="card card--yellow">
+          <span class="card__num">01</span>
+          <h3 class="card__title" data-i18n="services.s1t">Application Strategy</h3>
+          <p class="card__text" data-i18n="services.s1d">A personalized roadmap: which countries, which universities, which professors match your profile and goals.</p>
+        </article>
+
+        <article class="card card--pink">
+          <span class="card__num">02</span>
+          <h3 class="card__title" data-i18n="services.s2t">CV & Motivational Letter</h3>
+          <p class="card__text" data-i18n="services.s2d">Europass-ready CV and a cover letter that actually gets read — tailored to European PhD conventions.</p>
+        </article>
+
+        <article class="card card--cyan">
+          <span class="card__num">03</span>
+          <h3 class="card__title" data-i18n="services.s3t">Research Proposal</h3>
+          <p class="card__text" data-i18n="services.s3d">Structuring and polishing your research proposal from an idea into a competitive, fundable document.</p>
+        </article>
+
+        <article class="card card--lime">
+          <span class="card__num">04</span>
+          <h3 class="card__title" data-i18n="services.s4t">Interview Coaching</h3>
+          <p class="card__text" data-i18n="services.s4d">Mock interviews with live feedback so you walk in confident — in English, Spanish, or both.</p>
+        </article>
+
+        <article class="card card--orange">
+          <span class="card__num">05</span>
+          <h3 class="card__title" data-i18n="services.s5t">Funding & Scholarships</h3>
+          <p class="card__text" data-i18n="services.s5d">Full-bright, DAAD, MSCA, and institutional grants — know every route to a funded seat, not just the obvious ones.</p>
+        </article>
+
+        <article class="card card--blue">
+          <span class="card__num">06</span>
+          <h3 class="card__title" data-i18n="services.s6t">Visa & Relocation</h3>
+          <p class="card__text" data-i18n="services.s6d">Documents, deadlines, and practical steps so your arrival in Europe is smooth — not stressful.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== PACKAGES ===== -->
+    <section class="section packages" id="packages">
+      <div class="section__head">
+        <span class="tag tag--dark" data-i18n="packages.tag">Pricing</span>
+        <h2 class="section__title" data-i18n="packages.title">PICK YOUR<br><span class="hl">PACKAGE</span></h2>
+      </div>
+
+      <div class="packages__grid">
+
+        <article class="pkg pkg--ghost">
+          <span class="pkg__name" data-i18n="packages.p1n">Essential</span>
+          <div class="pkg__price"><span class="pkg__currency">€</span><span class="pkg__amount" data-i18n="packages.p1price">149</span></div>
+          <ul class="pkg__list">
+            <li data-i18n="packages.p1f1">Profile assessment (1h)</li>
+            <li data-i18n="packages.p1f2">CV / Europass review</li>
+            <li data-i18n="packages.p1f3">List of 5 targeted positions</li>
+            <li data-i18n="packages.p1f4">Email support for 7 days</li>
+          </ul>
+          <a href="#contact" class="btn btn--ghost" data-i18n="packages.p1cta">Get started</a>
+        </article>
+
+        <article class="pkg pkg--solid pkg--featured">
+          <span class="pkg__badge" data-i18n="packages.popular">Most popular</span>
+          <span class="pkg__name" data-i18n="packages.p2n">Pro</span>
+          <div class="pkg__price"><span class="pkg__currency">€</span><span class="pkg__amount" data-i18n="packages.p2price">449</span></div>
+          <ul class="pkg__list">
+            <li data-i18n="packages.p2f1">Everything in Essential</li>
+            <li data-i18n="packages.p2f2">3x research proposal revisions</li>
+            <li data-i18n="packages.p2f3">2x mock interviews</li>
+            <li data-i18n="packages.p2f4">Funding / scholarship strategy</li>
+            <li data-i18n="packages.p2f5">30 days email support</li>
+          </ul>
+          <a href="#contact" class="btn btn--dark" data-i18n="packages.p2cta">Go Pro</a>
+        </article>
+
+        <article class="pkg pkg--ghost">
+          <span class="pkg__name" data-i18n="packages.p3n">All-in</span>
+          <div class="pkg__price"><span class="pkg__currency">€</span><span class="pkg__amount" data-i18n="packages.p3price">899</span></div>
+          <ul class="pkg__list">
+            <li data-i18n="packages.p3f1">Everything in Pro</li>
+            <li data-i18n="packages.p3f2">Unlimited proposal revisions</li>
+            <li data-i18n="packages.p3f3">Priority matching to advisors</li>
+            <li data-i18n="packages.p3f4">Visa & relocation roadmap</li>
+            <li data-i18n="packages.p3f5">90 days email support</li>
+          </ul>
+          <a href="#contact" class="btn btn--ghost" data-i18n="packages.p3cta">Get everything</a>
+        </article>
+      </div>
+
+      <p class="packages__note">
+        <span data-i18n="packages.note1">Price tiers in EUR. Custom & payment plans available.</span>
+        <span data-i18n="packages.note2">Book a free 15-min call first — no strings attached.</span>
+      </p>
+    </section>
+
+    <!-- ===== PROCESS ===== -->
+    <section class="section process" id="process">
+      <div class="section__head">
+        <span class="tag" data-i18n="process.tag">How it works</span>
+        <h2 class="section__title" data-i18n="process.title">THE <span class="hl">ROADMAP</span></h2>
+      </div>
+
+      <ol class="steps">
+        <li class="step">
+          <span class="step__num">1</span>
+          <div>
+            <h3 data-i18n="process.s1t">Free discovery call</h3>
+            <p data-i18n="process.s1d">15 minutes. We map your profile, goals, and pick the right package.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num">2</span>
+          <div>
+            <h3 data-i18n="process.s2t">Strategy session</h3>
+            <p data-i18n="process.s2d">Deep dive into your background. We build your personal application roadmap.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num">3</span>
+          <div>
+            <h3 data-i18n="process.s3t">Application materials</h3>
+            <p data-i18n="process.s3d">CV, cover letters, and proposals shaped to European standards, reviewed together.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num">4</span>
+          <div>
+            <h3 data-i18n="process.s4t">Apply & interview</h3>
+            <p data-i18n="process.s4d">We target positions, you apply, and we drill interviews until you're confident.</p>
+          </div>
+        </li>
+        <li class="step">
+          <span class="step__num">5</span>
+          <div>
+            <h3 data-i18n="process.s5t">Offer & relocation</h3>
+            <p data-i18n="process.s5d">You accept the offer. I support the visa, admin, and relocation checklist.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="section about" id="about">
+      <div class="about__box">
+        <div class="about__text">
+          <span class="tag tag--dark" data-i18n="about.tag">About me</span>
+          <h2 class="section__title about__title" data-i18n="about.title">I WAS WHERE<br>YOU ARE <span class="hl">NOW</span></h2>
+          <p class="about__p" data-i18n="about.p1">
+            I moved to Europe from Latin America to pursue my own PhD. I've been through the
+            scholarship forms, the rejection emails, the language barriers — and the acceptance letter.
+          </p>
+          <p class="about__p" data-i18n="about.p2">
+            Today I coach and consult for students and professionals who want the same.
+            I speak your language: English and Spanish.
+          </p>
+          <ul class="about__stats">
+            <li><strong>120+</strong><span data-i18n="about.stat1">students coached</span></li>
+            <li><strong>38</strong><span data-i18n="about.stat2">admits to European unis</span></li>
+            <li><strong>92%</strong><span data-i18n="about.stat3">funded placements</span></li>
+          </ul>
+          <a class="btn btn--dark about__web" href="https://jeferydyepes.com/" target="_blank" rel="noopener">
+            <span data-i18n="about.website">Visit my personal website</span> ↗
+          </a>
+        </div>
+        <div class="about__photo sticker" data-i18n="about.photo">
+          YOUR<br>FACE<br>HERE
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section testimonials">
+      <div class="section__head">
+        <span class="tag" data-i18n="test.tag">Testimonials</span>
+        <h2 class="section__title" data-i18n="test.title">RESULTS <span class="hl">SPEAK</span></h2>
+      </div>
+
+      <div class="testi">
+        <blockquote class="testi__card card card--cyan">
+          <p data-i18n="test.q1">"I went from zero ideas to a funded position in the Netherlands in five months. The proposal help was a game changer."</p>
+          <footer>— <span data-i18n="test.a1">María, Mexico → Netherlands</span></footer>
+        </blockquote>
+        <blockquote class="testi__card card card--yellow">
+          <p data-i18n="test.q2">"The mock interviews were brutal — exactly what I needed. Walked into the real one calm and got the offer."</p>
+          <footer>— <span data-i18n="test.a2">Carlos, Colombia → Spain</span></footer>
+        </blockquote>
+        <blockquote class="testi__card card card--pink">
+          <p data-i18n="test.q3">"Clear strategy, honest feedback, and a coach who understood the Latin American context. Worth every euro."</p>
+          <footer>— <span data-i18n="test.a3">Valentina, Argentina → Germany</span></footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section class="section gallery" id="gallery">
+      <div class="section__head">
+        <span class="tag" data-i18n="gallery.tag">Gallery</span>
+        <h2 class="section__title" data-i18n="gallery.title">THE <span class="hl">JOURNEY</span></h2>
+      </div>
+
+      <div class="gallery__grid">
+        <figure class="gallery__item gallery__item--1"><span class="gallery__label">IMG 01</span></figure>
+        <figure class="gallery__item gallery__item--2"><span class="gallery__label">IMG 02</span></figure>
+        <figure class="gallery__item gallery__item--3"><span class="gallery__label">IMG 03</span></figure>
+        <figure class="gallery__item gallery__item--4"><span class="gallery__label">IMG 04</span></figure>
+        <figure class="gallery__item gallery__item--5"><span class="gallery__label">IMG 05</span></figure>
+        <figure class="gallery__item gallery__item--6"><span class="gallery__label">IMG 06</span></figure>
+      </div>
+
+      <p class="gallery__note" data-i18n="gallery.note">Placeholder photos — I'll add my own images here soon.</p>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="section faq" id="faq">
+      <div class="section__head">
+        <span class="tag tag--dark" data-i18n="faq.tag">FAQ</span>
+        <h2 class="section__title" data-i18n="faq.title">GOOD<br><span class="hl">QUESTIONS</span></h2>
+      </div>
+
+      <div class="faq__list">
+        <details class="faq__item" open>
+          <summary data-i18n="faq.q1">Do I need a master's degree to apply?</summary>
+          <p data-i18n="faq.a1">Most European PhDs require a master's, but exceptions exist. We'll map your specific case in the discovery call.</p>
+        </details>
+        <details class="faq__item">
+          <summary data-i18n="faq.q2">Are the sessions in English or Spanish?</summary>
+          <p data-i18n="faq.a2">Whatever you prefer. Most of my clients are Latin American, so Spanish is the default — with all application documents prepared in English.</p>
+        </details>
+        <details class="faq__item">
+          <summary data-i18n="faq.q3">How long does the process take?</summary>
+          <p data-i18n="faq.a3">A typical timeline is 4–9 months from start to a funded offer. Some land one faster; some take longer depending on the field.</p>
+        </details>
+        <details class="faq__item">
+          <summary data-i18n="faq.q4">What if I don't get an offer?</summary>
+          <p data-i18n="faq.a4">With the All-in package I stay with you until you get a funded offer, with ongoing strategy revisions along the way.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section contact" id="contact">
+      <div class="contact__box">
+        <span class="tag" data-i18n="contact.tag">Let's talk</span>
+        <h2 class="section__title" data-i18n="contact.title">READY TO<br>MOVE TO <span class="hl">EUROPE?</span></h2>
+        <p class="contact__sub" data-i18n="contact.sub">Book a free 15-minute call. Tell me where you want to go, and I'll tell you how to get there.</p>
+
+        <form class="contact__form" id="contactForm">
+          <input type="text" name="name" placeholder="Name / Nombre" aria-label="Name" required>
+          <input type="email" name="email" placeholder="Email" aria-label="Email" required>
+          <select name="package" aria-label="Package" required>
+            <option value="" data-i18n="contact.opt0">Choose a package…</option>
+            <option value="essential" data-i18n="contact.opt1">Essential</option>
+            <option value="pro" data-i18n="contact.opt2">Pro</option>
+            <option value="allin" data-i18n="contact.opt3">All-in</option>
+          </select>
+          <textarea name="message" rows="4" placeholder="Message / Mensaje" aria-label="Message" required></textarea>
+          <button type="submit" class="btn btn--primary btn--block" data-i18n="contact.submit">Request my free call</button>
+          <p class="contact__ok" id="formOk" hidden data-i18n="contact.ok">Thanks! I'll reply within 24 hours.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <a class="nav__logo" href="#top"><span class="nav__logo-mark">PhD<span class="nav__logo-accent">*</span>EU</span></a>
+    <p class="footer__line" data-i18n="footer.line">Coaching & consulting for future PhDs in Europe.</p>
+    <div class="footer__links">
+      <a href="mailto:hello@phdeu.coach" data-i18n="footer.email">hello@phdeu.coach</a>
+      <span class="footer__sep">·</span>
+      <a href="#" data-i18n="footer.ig">Instagram</a>
+      <span class="footer__sep">·</span>
+      <a href="#" data-i18n="footer.li">LinkedIn</a>
+    </div>
+    <p class="footer__copy">© <span id="year">2026</span> PhD Europe Coaching</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
